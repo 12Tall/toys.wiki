@@ -45,7 +45,7 @@ These commands above are basic, and used most frequently. And there are some adv
 ![branchs](https://www.liaoxuefeng.com/files/attachments/919023260793600/0)  
 *ref: <https://www.liaoxuefeng.com>*
 
-```
+```bash
 # branch: think is as time line
 # assume in the workspace  
 # yeah, the default branch is 'master'
