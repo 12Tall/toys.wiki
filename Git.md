@@ -39,6 +39,7 @@ git reset --hard HEAD^  # back to last commit
 git reset --hard 1094a  # back to a specified commit, '1094a' is a part of guid, which every commit has an unique one.
 git reflog  # show the command history
 ```
+## cooperation  
 
 These commands above are basic, and used most frequently. And there are some advanced instruction for cooperation:  
 ![branchs](https://www.liaoxuefeng.com/files/attachments/919023260793600/0)  
